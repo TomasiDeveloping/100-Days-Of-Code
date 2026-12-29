@@ -12,7 +12,7 @@
   "dependencies": {
     "ejs": "^3.1.10",
     "express": "^4.22.1",
-    "mssql": "^11.0.1",
+    "mssql": "^12.8.8",
     "mysql2": "^3.23.1"
   },
   "devDependencies": {
